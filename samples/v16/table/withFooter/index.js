@@ -16,15 +16,7 @@ const start = () => {
                 { type: "single", key: "buildColgroup" },
                 { type: "single", key: "buildHeader" },
                 { type: "single", key: "buildBody" },
-                { type: "single", key: "buildFooter" },
-                { type: "single", key: "set-search" },
-                { type: "single", key: "search-show-label" },
-                { type: "single", key: "search-show-helper" },
-                { type: "single", key: "search-show-input" },
-                { type: "multi", key: "set-serial" },
-                { type: "single", key: "serial-show-serial" },
-                { type: "multi", key: "options-show-button" },
-                { type: "multi", key: "options-show-edit-button" }
+                { type: "single", key: "buildFooter" }
             ],
             base: localBase,
             data: { columns, data },
