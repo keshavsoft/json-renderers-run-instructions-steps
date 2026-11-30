@@ -1613,7 +1613,7 @@ var e = {
 	});
 }, l = o;
 c(o);
-// src/v15/single/guard/templateKey.js
+// src/v16/single/guard/templateKey.js
 var u = (e) => typeof e == "string" && e.trim().length > 0, d = (e, n, r) => {
 	let i = (n) => t(e, n, r), a = (e, t) => {
 		u(e) || i(`${t} must be a non-empty string`), l[e] === void 0 && i(`template was not found for ${t} "${e}"`);
