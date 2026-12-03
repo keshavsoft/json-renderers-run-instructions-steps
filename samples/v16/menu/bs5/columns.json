@@ -1,0 +1,31 @@
+[
+  {
+    "columnName": "itemName",
+    "label": "Item Name",
+    "type": "text",
+    "width": "260px",
+    "placeholder": "Enter item description...",
+    "required": true,
+    "class": "bi bi-table fs-4 d-block mx-auto mb-1"
+  },
+  {
+    "columnName": "category",
+    "label": "Category",
+    "type": "select",
+    "width": "180px",
+    "options": [
+      "Fasteners",
+      "Raw Materials",
+      "Extrusions",
+      "Electrical"
+    ],
+    "required": true
+  },
+  {
+    "columnName": "baseUnit",
+    "label": "Base Unit",
+    "type": "text",
+    "width": "120px",
+    "placeholder": "e.g. kgs, pcs, boxes"
+  }
+]
