@@ -1,10 +1,9 @@
-import columns from "./columns.json" with { type: "json" };
-import data from "./data.json" with { type: "json" };
+import items from "./items.json" with { type: "json" };
 
 import spec from "https://keshavsoft.github.io/declarative-spec/json/v8/spec.json" with { type: "json" };
 import instructions from "https://keshavsoft.github.io/declarative-instructions-single/json/v6/instructions.json" with { type: "json" };
 
-import "../../../../docs/dist/v16/min.js";
+import "../../../../docs/dist/v17/min.js";
 
 const targetHtmlId = "dom-render-container";
 
@@ -19,7 +18,7 @@ const start = () => {
                 { type: "single", key: "buildHeaderNavItems" }
             ],
             base: localBase,
-            data: { items: columns, data },
+            data: { items },
             showLog: false
         });
         console.log("result : ", result);
