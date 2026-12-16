@@ -1,9 +1,6 @@
 import items from "./items.json" with { type: "json" };
 
-import spec from "https://keshavsoft.github.io/declarative-spec/json/v8/spec.json" with { type: "json" };
-import instructions from "https://keshavsoft.github.io/declarative-instructions-single/json/v6/instructions.json" with { type: "json" };
-
-import "../../../../docs/dist/v17/min.js";
+import spec from "https://keshavsoft.github.io/declarative-spec-base/json/v4/spec.json" with { type: "json" };
 
 const targetHtmlId = "dom-render-container";
 
