@@ -2443,10 +2443,28 @@ var e = {
 				}
 			}, "${label}"]
 		}]
+	},
+	buildHeaderNavItemTemplateResponsive: {
+		tagName: "li",
+		attributes: { class: "nav-item" },
+		children: [{
+			tagName: "a",
+			attributes: {
+				href: "${href}",
+				class: "nav-link text-white d-flex flex-row-reverse justify-content-between align-items-center flex-lg-column text-lg-center"
+			},
+			children: [{
+				tagName: "i",
+				attributes: {
+					class: "${class}",
+					"aria-hidden": "true"
+				}
+			}, "${label}"]
+		}]
 	}
 }, s = {
 	name: "declarative-spec",
-	version: "1.8.1"
+	version: "1.9.1"
 }, c = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: s,

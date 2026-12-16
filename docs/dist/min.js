@@ -2443,10 +2443,28 @@ var e = {
 				}
 			}, "${label}"]
 		}]
+	},
+	buildHeaderNavItemTemplateResponsive: {
+		tagName: "li",
+		attributes: { class: "nav-item" },
+		children: [{
+			tagName: "a",
+			attributes: {
+				href: "${href}",
+				class: "nav-link text-white d-flex flex-row-reverse justify-content-between align-items-center flex-lg-column text-lg-center"
+			},
+			children: [{
+				tagName: "i",
+				attributes: {
+					class: "${class}",
+					"aria-hidden": "true"
+				}
+			}, "${label}"]
+		}]
 	}
 }, s = {
 	name: "declarative-spec",
-	version: "1.8.1"
+	version: "1.9.1"
 }, c = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: s,
@@ -2454,7 +2472,7 @@ var e = {
 	});
 }, l = o;
 c(o);
-// src/v18/single/guard/templateKey.js
+// src/v19/single/guard/templateKey.js
 var u = (e) => typeof e == "string" && e.trim().length > 0, d = (e, n, r) => {
 	let i = (n) => t(e, n, r), a = (e, t) => {
 		u(e) || i(`${t} must be a non-empty string`), l[e] === void 0 && i(`template was not found for ${t} "${e}"`);
@@ -5179,7 +5197,7 @@ var on = ({ outer: e = [], outerSpec: t, getInner: n, innerSpec: r } = {}) => e.
 	return n && console.log("result : ", i), mn(e, t, i), n && console.log("state : ", t), t;
 };
 gn(_n);
-// src/v18/single/index.js
+// src/v19/single/index.js
 var vn = (t, n, r = !1) => {
 	let i = e[t];
 	if (!i) throw Error(`Single instruction not found: ${t}`);
@@ -5518,7 +5536,7 @@ var vn = (t, n, r = !1) => {
 	return a(i, t, n);
 }, Pn = {
 	name: "json-renderers-run-instructions-steps",
-	version: "1.18.1"
+	version: "1.19.1"
 }, Fn = (e) => {
 	typeof globalThis < "u" && e && (globalThis.ks ??= {}, globalThis.ks.jsonRenderers ??= {}, globalThis.ks.jsonRenderers.runInstructions ??= {}, globalThis.ks.jsonRenderers.runInstructions.steps = {
 		meta: Pn,
