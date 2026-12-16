@@ -5572,7 +5572,7 @@ var yn = (t, n, r = !1) => {
 	return a(i, t, n);
 }, Gn = {
 	name: "json-renderers-run-instructions-steps",
-	version: "1.19.1"
+	version: "1.20.1"
 }, Kn = (e) => {
 	typeof globalThis < "u" && e && (globalThis.ks ??= {}, globalThis.ks.jsonRenderers ??= {}, globalThis.ks.jsonRenderers.runInstructions ??= {}, globalThis.ks.jsonRenderers.runInstructions.steps = {
 		meta: Gn,
