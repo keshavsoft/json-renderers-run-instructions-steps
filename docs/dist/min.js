@@ -1,4 +1,4 @@
-// node_modules/declarative-instructions-single/src/v7/index.js
+// node_modules/declarative-instructions-single/src/v8/index.js
 var e = {
 	"options-search": {
 		narration: "Insert the search toolbar frame before the table when a search feature is enabled.",
@@ -233,6 +233,19 @@ var e = {
 		sourcePath: "$.data.items",
 		templateKey: "buildHeaderNavItemTemplateResponsive",
 		func: "fromCollection"
+	},
+	insertMenuById: {
+		narration: "Insert the existing headerBase menu into #menu-slot.",
+		destinationPath: {
+			fileName: "base",
+			filePath: ["children"],
+			action: "push",
+			jsonPath: "$.base..*[?@.attributes.id == 'menu-slot'].children"
+		},
+		sourcePath: null,
+		templateKey: "headerBase",
+		func: null,
+		skipIf: "$..*[?@.attributes['data-role'] == 'header-nav-list']"
 	}
 }, t = (e, t, n = {}) => {
 	throw n.type === "multi" ? Error(`Invalid multi instruction "${e}" at step ${n.stepIndex + 1}: ${t}`) : Error(`Invalid single instruction "${e}": ${t}`);
@@ -2474,7 +2487,7 @@ var e = {
 	}
 }, s = {
 	name: "declarative-spec",
-	version: "1.10.1"
+	version: "1.11.1"
 }, c = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: s,
